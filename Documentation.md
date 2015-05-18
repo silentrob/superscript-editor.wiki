@@ -11,8 +11,11 @@ SuperScript is a dialog system and bot engine for creating human-like chat bots.
 
 # Triggers
 
+![image](https://cloud.githubusercontent.com/assets/867133/7691128/71670492-fd8e-11e4-98db-eb1a2aa5fb25.png)
+
 ## Basic triggers
-...
+
+![image](https://cloud.githubusercontent.com/assets/867133/7691158/ab3b405c-fd8e-11e4-8e10-569ece693322.png)
 
 ## Question triggers
 
@@ -91,6 +94,8 @@ SuperScript is a dialog system and bot engine for creating human-like chat bots.
 
 # Topics
 
+![image](https://cloud.githubusercontent.com/assets/867133/7691109/51fca8e6-fd8e-11e4-8aa2-a940e9a54715.png)
+
 ## Creating a topic
 ...
 
@@ -110,4 +115,19 @@ SuperScript is a dialog system and bot engine for creating human-like chat bots.
 ...
 
 # Knowledge
-...
+
+## Concepts
+
+## World knowledge
+
+## Bot knowledge
+
+![image](https://cloud.githubusercontent.com/assets/867133/7691172/cd0c32b8-fd8e-11e4-9958-cc668a3e2d80.png)
+
+## User knowledge
+
+![image](https://cloud.githubusercontent.com/assets/867133/7691193/efb90f34-fd8e-11e4-849b-e944403701e5.png)
+
+# Testing the bot
+
+![image](https://cloud.githubusercontent.com/assets/867133/7691099/32975514-fd8e-11e4-8ccc-64ce5588386c.png)
