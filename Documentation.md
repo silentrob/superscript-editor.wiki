@@ -46,13 +46,41 @@ A basic trigger will match the text in user input and offer a reply.
 ...
 
 #### Alternates
-...
+Alternates are used when you have a range of words that could fit into the rule, but one is required.
+
+`my (truck|car|van) is red`
+
+The above will allow any of these replies:
+
+```
+My truck is red.
+My car is red.
+My van is red.
+```
+
+Alternates capture the used term (for usage in replies), and can also be used in replies.
 
 #### Optionals
-...
+Optionals can be used to add an extra optional word in triggers:
+
+`my [big] red balloon [is awesome]`
+
+The above will allow all of these options below:
+
+```
+my red balloon
+my big red balloon
+my red balloon is awesome
+my big red balloon is awesome
+```
+
+Optionals are not captured, and do not work in replies.
 
 #### Parts of speech
 ...
+
+#### Normalization
+A trigger that generates a reply to `Hello bot!` will also generate a reply to `Hey bot!`, `Hi bot!`, `Cheers bot!`. This is because many words are normalized (for example hello, hey, hi, hola, cheers, etc to ~emohello see [Normalizer](https://github.com/silentrob/normalizer/tree/master/data) for the full list of words that are normalized (and other changes to text in general).
 
 #### WordNet expansion
 ...
@@ -79,6 +107,11 @@ A basic trigger will match the text in user input and offer a reply.
 
 #### Random reply
 ...
+
+#### Alternates
+By using alternates in replies, you don't need multiple replies, in case you just want to alter/randomize a few words:
+
+`Sounds (cool|nice|good|fine) for me!`
 
 ## Conversations
 ...
@@ -108,7 +141,12 @@ A basic trigger will match the text in user input and offer a reply.
 #### Adding gambits
 Once you've created a topic, you can create a new gambit from inside it.
 
-Remember that you will need to sort the gambits—a user input will match the first trigger in the order the gambits are in the topic.
+#### Ordering gambits
+Gambits are prioritized in order they are listed in the topic. Any user input will try to match the trigger rules in the first gambit. If they match, it will give a reply from the first gambit. If they do not match, it will go to the second gambit to look for rules and so on.
+
+For example, if you create the universal * trigger in the first gambit, it will be used always, and the rest of the gambits will be ignored.
+
+The solution is to sort the gambits in the topic, by using the **Sort topic** button in the top right corner. This will automatically sort the topics, so the most greedy trigger gets placed last. You can also manually sort them by dragging to reorder.
 
 ## The *random* topic
 ...
