@@ -116,15 +116,14 @@ By using alternates in replies, you don't need multiple replies, in case you jus
 ## Conversations
 For conversation to really flow you need to have more then one exchange. We use a % command to recall the previous thing said and continue to build off of that.
 
-`
+```
 + * 
 - What is your favorite color?
 
 
   + *1
   % What is your favorite color?
-  - <cap> is mine too.
-`
+  - <cap> is mine too.```
 
 So let's walk though this example. Some input comes into the system and the open wildcard matches and replies with `What is your favorite color?`
 
